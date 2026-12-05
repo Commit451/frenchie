@@ -1,0 +1,16 @@
+[versions]
+kotlin = "2.5.0"
+benManesVersions = "0.67.0"
+moshi = "1.15.2"
+junit = "4.13.2"
+guava = "33.4.8-jre"
+
+[libraries]
+moshi = { module = "com.squareup.moshi:moshi", version.ref = "moshi" }
+moshi-kotlin = { module = "com.squareup.moshi:moshi-kotlin", version.ref = "moshi" }
+junit = { module = "junit:junit", version.ref = "junit" }
+guava = { module = "com.google.guava:guava", version.ref = "guava" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+ben-manes-versions = { id = "com.github.ben-manes.versions", version.ref = "benManesVersions" }

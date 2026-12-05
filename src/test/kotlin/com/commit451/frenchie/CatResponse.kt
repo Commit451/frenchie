@@ -2,6 +2,6 @@ package com.commit451.frenchie
 
 class CatResponse {
 
-    @field:ObjectOrArray
+    @ObjectOrArray
     lateinit var cats: List<Cat>
 }

@@ -1,7 +1,7 @@
 # frenchie
 Additional classes and extensions for [Moshi](https://github.com/square/moshi)
 
-[![Build Status](https://travis-ci.org/Commit451/frenchie.svg?branch=master)](https://travis-ci.org/Commit451/frenchie) [![](https://jitpack.io/v/Commit451/frenchie.svg)](https://jitpack.io/#Commit451/frenchie)
+[![Build](https://github.com/Commit451/frenchie/actions/workflows/ci.yml/badge.svg)](https://github.com/Commit451/frenchie/actions/workflows/ci.yml) [![](https://jitpack.io/v/Commit451/frenchie.svg)](https://jitpack.io/#Commit451/frenchie)
 
 ## Gradle Dependency
 Add the jitpack url to the project:
@@ -44,7 +44,7 @@ This is a challenge to deal with with JSON parsing libraries. To overcome this, 
 ```kotlin
 class CatResponse {
 
-    @field:ObjectOrArray
+    @ObjectOrArray
     lateinit var cats: List<Cat>
 }
 ```

@@ -1,6 +1,7 @@
 package com.commit451.frenchie
 
 import com.squareup.moshi.Moshi
+import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
 import org.junit.Assert
 import org.junit.Test
 
@@ -11,6 +12,7 @@ class ObjectOrArrayTest {
         fun createMoshi(): Moshi {
             return Moshi.Builder()
                     .add(ObjectOrArrayAdapterFactory())
+                    .add(KotlinJsonAdapterFactory())
                     .build()
         }
     }
